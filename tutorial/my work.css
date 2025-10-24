@@ -1,0 +1,24 @@
+img {
+    width: 150px;
+}
+.content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: auto;
+    margin-right: auto;
+}
+.container {
+    width: 500px;
+    border-style: solid;
+    border-color: #ddebf8;
+    border-width: 1px;
+    padding: 20px;
+    background-color: #ddebf8;
+    border-bottom: solid rgb(201, 157, 201) 6px;
+   
+}
+.about {
+    text-align: center;
+}
